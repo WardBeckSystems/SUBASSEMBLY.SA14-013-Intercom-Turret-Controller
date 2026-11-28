@@ -6,10 +6,18 @@ Ward-Beck Systems sub-assembly SA14-013. A circuit-board assembly used inside mo
 
 [microCOM](https://wardbecksystems.github.io/WBSps.ca/PAGES/microCOM.html)
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [19xx - 14-013-02-001 - SA14-013 INTERCOM TURRET CONTROLLER SCHEMATIC - ISS 8.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-013-02-001%20-%20SA14-013%20INTERCOM%20TURRET%20CONTROLLER%20SCHEMATIC%20-%20ISS%208.jpg)
-- [1981 - microCOM - 14-013-02-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Products/MICRO%20SERIES/microCOM/1981%20-%20microCOM%20-%2014-013-02-001.jpg)
+Drawing numbers read `14-013-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-013 | 14-013-02-001 (schematic) · 14-013-06-001 (component layout) |  |
+
+### SA14-013
+
+- B14-013-02-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- B14-013-06-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
